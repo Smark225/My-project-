@@ -1,0 +1,289 @@
+ @import url('https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Pormpt" , sans-serif;
+ }
+
+ .container {
+    max-width: 1170px;
+    margin: 0 auto;
+ }
+
+ nav  {
+    background-color: black;
+    height: 60px;
+
+    .nav-wrapper {
+        display: flex;
+        justify-content: space-between;
+        height: 60px;
+        align-items: center;
+
+        .logo {
+            a {
+                font-size: 24px;
+                font-weight: bold;
+                color: white;
+                text-decoration: none;
+            }
+        }
+
+        .menu {
+            display: flex;
+            list-style: none;
+
+            li {
+                margin: 0 20px;
+
+                a {
+                    text-decoration: none;
+                    color: white;
+                    font-size: 16px;
+                }
+            }
+        }
+    }
+
+    @media only screen and (max-width:480px) {
+        height: auto;
+        padding: 30px 0;
+
+        .nav-wrapper {
+            height: auto;
+            flex-direction: column;
+
+            .menu {
+                margin-top: 20px;
+            }
+        }
+    }
+ }
+
+ .banner {
+    padding: 40px 0;
+
+    .banner-wrapper {
+        display: flex;
+        align-items: center;
+
+        .banner-info {
+            h1 {
+                font-size: 36px;
+                font-weight: bold;
+            }
+            p {
+                margin: 20px 0;
+                padding: 10px;
+            }
+
+            .banner-btn { 
+                background-color: black;
+                color: white;
+                text-decoration: none;
+                width: 200px;
+                height: 40px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                transition: 0.5s;
+                border: 1px solid black;
+
+                &:hover {
+                    background-color: white;
+                    color: black;
+                    border: 1px solid black;
+                }
+            }
+        }
+
+        .banner-img {
+            transition: 0.5s;
+
+            &:hover {
+                scale: 1.1;
+            }
+        }
+    }
+
+    @media only screen and (max-width: 480px) {
+
+        .banner-wrapper {
+           flex-direction: column;
+           padding: 20px;
+        }
+    }
+ }
+
+ .cta {
+    background-color: black;
+    /* background-color: gray; */
+    height: 500px;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+
+    .cta-wrapper {
+        height: 400px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        .cta-info {
+            h3 {
+                font-size: 30px;
+                font-weight: bold;
+            }
+
+            p {
+                font-size: 20px;
+            }
+
+            img {
+                width: 240px;
+                margin-top: 30px;
+                transition: 0.5s;
+                &:hover {
+                    scale: 1.1;
+                }
+            }
+        }
+
+    }
+
+ }
+
+ .products{
+    padding: 30px 0;
+    /* margin: auto; */
+
+    .products-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 30px;
+
+        .products-grid-item {
+            border: 1px solid #ccc;
+            padding: 15px;
+            position: relative;
+
+            .product-best-seller{
+                position: absolute;
+                color: #ccc;
+                background-color: black;
+                padding: 5px 10px;
+                font-size: 14px;
+                top: 0;
+            }
+
+            .product-grid-item-img {
+
+                img {
+                    width: 100%;
+                    transition: 0.5s;
+                    border: 1px solid black;
+
+                    &:hover {
+                        scale: 1.1;
+                        
+                    }
+                }
+            }
+
+            .product-grid-item-info {
+                h3 {
+                    font-size: 24px;
+                    font-weight: bold;
+                }
+
+                p {
+                    font-size: 20px;
+                }
+
+                .products-grid-item-btn {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    padding: 10px;
+                    color: white;
+                    background-color: black;
+                    text-decoration: none;
+                    margin-top: 20px;
+                    transition: 0.5s;
+                    border: 1px solid black;
+
+                    &:hover {
+                    background-color: white;
+                    color: black;
+                    border: 1px solid black;
+
+                    }
+                }
+            }
+        }
+    }
+
+    @media only screen and (max-width:480px) {
+        .products-grid {
+            grid-template-columns: 1fr ;
+
+            .products-grid-item {
+                margin: 20px;
+            }
+        }
+    }
+ }
+
+ footer {
+    background-color: black;
+    color: #ccc;
+
+    .footer-top {
+        height: 500px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        .footer-top-info {
+            text-align: center;
+            width: 900px;
+
+            h3 {
+                font-size: 36px;
+                font-weight: bold;
+            }
+           
+            img {
+                width: 35%;
+                transition: 0.5s;
+                border: 1px solid black;
+                &:hover {
+                    scale: 1.1;
+                }
+            }
+        }
+    }
+    .footer-devider {
+        height: 1px;
+        max-width: 1170px;
+        background-color: #333;
+        margin: 0 auto;
+    }
+
+    .footer-bottom {
+        h4 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 10px;
+        }
+        p {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+        }
+    }
+
+    
+ }
